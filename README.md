@@ -1,5 +1,7 @@
 <div align="center">
 
+> **Retired 2026-12-10.** Merged into [background-be-gone](https://github.com/TheBooleanJulian/background-be-gone), which does everything this bot did plus a web app. This repository is archived.
+
 # transparent-bg
 
 **A Telegram bot that strips the background out of any photo you send it and hands back a transparent PNG.**
